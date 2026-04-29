@@ -1,0 +1,54 @@
+# Maven / Java build output
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Keep Maven wrapper if you add it later
+!.mvn/wrapper/maven-wrapper.jar
+
+# Local dependencies / extracted archives
+mysql-connector-j-*/
+
+# Local Codex files
+.codex/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
